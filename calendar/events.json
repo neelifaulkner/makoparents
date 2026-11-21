@@ -1,18 +1,5 @@
 [
   {
-    "title": "Friendsgiving at Orange Beach Senior Center",
-    "start": "2026-11-20T10:00:00.000Z",
-    "end": "2026-11-20T12:00:00.000Z",
-    "allDay": false,
-    "categories": [
-      "community",
-      "sports"
-    ],
-    "location": "<p>Orange Beach Senior Center</p> - 26251 Canal Road  Orange Beach AL 36561",
-    "link": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34",
-    "notes": " https://orangebeachal.gov/calendar.aspx?EID=11269"
-  },
-  {
     "title": "Namaste by the Bay - Free Community Yoga",
     "start": "2026-11-21T09:00:00.000Z",
     "end": "2026-11-21T10:00:00.000Z",
